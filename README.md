@@ -27,4 +27,4 @@ A simple Python application that displays real-time weather information and fore
    python weather_app.py
 
 4. Enter your API key and city name.
-5. 
+   
